@@ -1,0 +1,411 @@
+{
+  "datos": {
+    "filas_originales": 2453,
+    "filas_limpias": 2453,
+    "pedidos_validos": 2356,
+    "pedidos_descartados": 97
+  },
+  "ventas": {
+    "periodo": "2023-04 a 2026-11",
+    "meses": 44,
+    "ventas_totales_mxn": 147799364.0,
+    "pedidos": 2353,
+    "clientes_unicos": 1319,
+    "ticket_promedio_mxn": 62813.0,
+    "ticket_mediano_mxn": 30700.0,
+    "por_canal": [
+      {
+        "canal": "Chat / showroom",
+        "ventas_mxn": 78264696.0,
+        "pedidos": 1078,
+        "participacion_pct": 53.0
+      },
+      {
+        "canal": "Tienda en línea",
+        "ventas_mxn": 69534668.0,
+        "pedidos": 1275,
+        "participacion_pct": 47.0
+      }
+    ],
+    "por_categoria": [
+      {
+        "categoria": "Cocción",
+        "ventas_mxn": 35772449.0,
+        "pedidos": 563,
+        "participacion_pct": 51.4
+      },
+      {
+        "categoria": "Refrigeración",
+        "ventas_mxn": 17044311.0,
+        "pedidos": 309,
+        "participacion_pct": 24.5
+      },
+      {
+        "categoria": "Preparación",
+        "ventas_mxn": 4754456.0,
+        "pedidos": 93,
+        "participacion_pct": 6.8
+      },
+      {
+        "categoria": "Acero y mobiliario",
+        "ventas_mxn": 4437773.0,
+        "pedidos": 113,
+        "participacion_pct": 6.4
+      },
+      {
+        "categoria": "Lavado",
+        "ventas_mxn": 2511933.0,
+        "pedidos": 34,
+        "participacion_pct": 3.6
+      },
+      {
+        "categoria": "Bebidas y postres",
+        "ventas_mxn": 1837306.0,
+        "pedidos": 34,
+        "participacion_pct": 2.6
+      },
+      {
+        "categoria": "Hielo",
+        "ventas_mxn": 1587925.0,
+        "pedidos": 18,
+        "participacion_pct": 2.3
+      },
+      {
+        "categoria": "Otro",
+        "ventas_mxn": 1263578.0,
+        "pedidos": 47,
+        "participacion_pct": 1.8
+      },
+      {
+        "categoria": "Accesorios",
+        "ventas_mxn": 273926.0,
+        "pedidos": 50,
+        "participacion_pct": 0.4
+      },
+      {
+        "categoria": "Servicio y envío",
+        "ventas_mxn": 51012.0,
+        "pedidos": 14,
+        "participacion_pct": 0.1
+      }
+    ],
+    "por_region": [
+      {
+        "region": "Ciudad de México",
+        "ventas_mxn": 36624870.0,
+        "pedidos": 667,
+        "participacion_pct": 39.2
+      },
+      {
+        "region": "Estado de México",
+        "ventas_mxn": 13098763.0,
+        "pedidos": 262,
+        "participacion_pct": 14.0
+      },
+      {
+        "region": "Jalisco",
+        "ventas_mxn": 12963115.0,
+        "pedidos": 140,
+        "participacion_pct": 13.9
+      },
+      {
+        "region": "Oaxaca",
+        "ventas_mxn": 5703524.0,
+        "pedidos": 78,
+        "participacion_pct": 6.1
+      },
+      {
+        "region": "Coahuila",
+        "ventas_mxn": 3010601.0,
+        "pedidos": 30,
+        "participacion_pct": 3.2
+      },
+      {
+        "region": "Aguascalientes",
+        "ventas_mxn": 2937112.0,
+        "pedidos": 79,
+        "participacion_pct": 3.1
+      },
+      {
+        "region": "Morelos",
+        "ventas_mxn": 2636872.0,
+        "pedidos": 28,
+        "participacion_pct": 2.8
+      },
+      {
+        "region": "Querétaro",
+        "ventas_mxn": 1930610.0,
+        "pedidos": 36,
+        "participacion_pct": 2.1
+      },
+      {
+        "region": "Tamaulipas",
+        "ventas_mxn": 1432185.0,
+        "pedidos": 13,
+        "participacion_pct": 1.5
+      },
+      {
+        "region": "Guerrero",
+        "ventas_mxn": 1285274.0,
+        "pedidos": 11,
+        "participacion_pct": 1.4
+      }
+    ],
+    "por_condicion": [
+      {
+        "condicion": "Nuevo",
+        "ventas_mxn": 38733130.0,
+        "pedidos": 853,
+        "participacion_pct": 55.7
+      },
+      {
+        "condicion": "Seminuevo",
+        "ventas_mxn": 27446062.0,
+        "pedidos": 392,
+        "participacion_pct": 39.5
+      },
+      {
+        "condicion": "Outlet",
+        "ventas_mxn": 3355477.0,
+        "pedidos": 30,
+        "participacion_pct": 4.8
+      }
+    ],
+    "ventas_por_anio": {
+      "2023": 13498686.0,
+      "2024": 33624215.0,
+      "2025": 49649467.0,
+      "2026": 51026996.0
+    },
+    "regresion": {
+      "intercepto": 1266240.0,
+      "pendiente_mxn_por_mes": 97341.0,
+      "r2": 0.543,
+      "mae_mxn": 779901.0,
+      "pronostico": [
+        {
+          "mes": "2026-12",
+          "ventas_mxn": 5549255.0
+        },
+        {
+          "mes": "2027-01",
+          "ventas_mxn": 5646596.0
+        },
+        {
+          "mes": "2027-02",
+          "ventas_mxn": 5743937.0
+        },
+        {
+          "mes": "2027-03",
+          "ventas_mxn": 5841278.0
+        },
+        {
+          "mes": "2027-04",
+          "ventas_mxn": 5938620.0
+        },
+        {
+          "mes": "2027-05",
+          "ventas_mxn": 6035961.0
+        }
+      ]
+    },
+    "indice_estacional": {
+      "1": 0.71,
+      "2": 1.18,
+      "3": 1.0,
+      "4": 0.91,
+      "5": 0.96,
+      "6": 0.92,
+      "7": 0.8,
+      "8": 1.0,
+      "9": 0.89,
+      "10": 1.07,
+      "11": 1.76,
+      "12": 0.69
+    }
+  },
+  "segmentos": {
+    "fecha_referencia": "2026-12-01",
+    "clientes": 1319,
+    "k_elegido": 4,
+    "evaluacion_k": [
+      {
+        "k": 2,
+        "inercia": 2671.0,
+        "silueta": 0.425
+      },
+      {
+        "k": 3,
+        "inercia": 1962.0,
+        "silueta": 0.406
+      },
+      {
+        "k": 4,
+        "inercia": 1509.3,
+        "silueta": 0.387
+      },
+      {
+        "k": 5,
+        "inercia": 1238.2,
+        "silueta": 0.373
+      },
+      {
+        "k": 6,
+        "inercia": 1087.2,
+        "silueta": 0.352
+      },
+      {
+        "k": 7,
+        "inercia": 956.2,
+        "silueta": 0.317
+      },
+      {
+        "k": 8,
+        "inercia": 857.4,
+        "silueta": 0.326
+      }
+    ],
+    "silueta_final": 0.387,
+    "pca_varianza_explicada": [
+      0.535,
+      0.305
+    ],
+    "perfil_segmentos": [
+      {
+        "segmento": 0,
+        "clientes": 800,
+        "recencia_dias": 644.5,
+        "frecuencia": 1.2,
+        "monto_total": 40796.6,
+        "monto_suma": 56845293.0,
+        "pct_clientes": 60.7,
+        "pct_ventas": 38.5,
+        "nombre": "Ocasionales inactivos (ticket alto)"
+      },
+      {
+        "segmento": 1,
+        "clientes": 175,
+        "recencia_dias": 279.0,
+        "frecuencia": 5.4,
+        "monto_total": 256338.0,
+        "monto_suma": 73303283.7,
+        "pct_clientes": 13.3,
+        "pct_ventas": 49.6,
+        "nombre": "Clientes frecuentes activos"
+      },
+      {
+        "segmento": 2,
+        "clientes": 168,
+        "recencia_dias": 626.5,
+        "frecuencia": 1.0,
+        "monto_total": 3528.9,
+        "monto_suma": 794874.9,
+        "pct_clientes": 12.7,
+        "pct_ventas": 0.5,
+        "nombre": "Ocasionales inactivos (ticket bajo)"
+      },
+      {
+        "segmento": 3,
+        "clientes": 176,
+        "recencia_dias": 48.0,
+        "frecuencia": 1.3,
+        "monto_total": 49587.4,
+        "monto_suma": 16855912.7,
+        "pct_clientes": 13.3,
+        "pct_ventas": 11.4,
+        "nombre": "Nuevos o recientes"
+      }
+    ]
+  },
+  "recompra": {
+    "fecha_corte": "2026-06-01",
+    "fecha_fin": "2026-12-01",
+    "clientes": 1105,
+    "tasa_recompra_pct": 7.3,
+    "entrenamiento": 773,
+    "prueba": 332,
+    "metricas": [
+      {
+        "modelo": "Línea base (clase mayoritaria)",
+        "exactitud": 0.928,
+        "precision": 0.0,
+        "sensibilidad": 0.0,
+        "f1": 0.0,
+        "auc_roc": 0.5
+      },
+      {
+        "modelo": "Regresión logística",
+        "exactitud": 0.702,
+        "precision": 0.162,
+        "sensibilidad": 0.75,
+        "f1": 0.267,
+        "auc_roc": 0.771
+      },
+      {
+        "modelo": "Bosque aleatorio",
+        "exactitud": 0.738,
+        "precision": 0.182,
+        "sensibilidad": 0.75,
+        "f1": 0.293,
+        "auc_roc": 0.844
+      }
+    ],
+    "mejor_modelo": "Bosque aleatorio",
+    "matrices_confusion": {
+      "Línea base (clase mayoritaria)": [
+        [
+          308,
+          0
+        ],
+        [
+          24,
+          0
+        ]
+      ],
+      "Regresión logística": [
+        [
+          215,
+          93
+        ],
+        [
+          6,
+          18
+        ]
+      ],
+      "Bosque aleatorio": [
+        [
+          227,
+          81
+        ],
+        [
+          6,
+          18
+        ]
+      ]
+    },
+    "importancia_variables": {
+      "recencia_dias": 0.343,
+      "antiguedad_dias": 0.173,
+      "monto_total": 0.13,
+      "frecuencia": 0.095,
+      "ticket_promedio": 0.091,
+      "canal_principal_Chat / showroom": 0.034,
+      "canal_principal_Tienda en línea": 0.034,
+      "categoria_principal_Sin dato": 0.019,
+      "categoria_principal_Refrigeración": 0.017,
+      "region_grupo_Sin dato": 0.012
+    },
+    "coeficientes_logistica": {
+      "recencia_dias": -1.447,
+      "categoria_principal_Accesorios": -0.626,
+      "categoria_principal_Otro": -0.516,
+      "antiguedad_dias": -0.466,
+      "categoria_principal_Bebidas y postres": -0.45,
+      "frecuencia": 0.412,
+      "monto_total": 0.409,
+      "ticket_promedio": -0.378,
+      "categoria_principal_Refrigeración": 0.363,
+      "categoria_principal_Hielo": -0.355
+    }
+  }
+}
