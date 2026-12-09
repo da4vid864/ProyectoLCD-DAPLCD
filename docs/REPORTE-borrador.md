@@ -7,7 +7,7 @@
 **Nombre(s):** [Tu nombre]
 **Asignatura:** Desarrollo de Aplicaciones para Análisis de Datos
 **Título del proyecto:** Análisis de ventas, segmentación y predicción de recompra de clientes de un distribuidor de equipo para cocina profesional
-**Repositorio:** [URL pública de GitHub]
+**Repositorio:** https://github.com/da4vid864/ProyectoLCD-DAPLCD
 
 ---
 

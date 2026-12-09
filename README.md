@@ -24,8 +24,8 @@ El código está escrito con **programación orientada a objetos** y responde tr
 Requiere **Python 3.10 o más reciente**.
 
 ```bash
-git clone <URL-de-este-repositorio>
-cd proyecto-analisis-ventas-preheated
+git clone https://github.com/da4vid864/ProyectoLCD-DAPLCD.git
+cd ProyectoLCD-DAPLCD
 python -m venv .venv
 # Windows:
 .venv\Scripts\activate
@@ -257,7 +257,7 @@ Ver `resultados/resumen.md` para todas las tablas.
 ## Estructura
 
 ```
-proyecto-analisis-ventas-preheated/
+ProyectoLCD-DAPLCD/
 ├── main.py
 ├── requirements.txt
 ├── preheated_analisis/      # paquete con las clases
